@@ -1,0 +1,8 @@
+the notes were implemented not for save general information but for saving instructions of self improvment, giving the llm the power to edit its own instructions in the system prompt for better performance.
+the notes are stored in a yaml file and are loaded into the system prompt at each iteration, allowing the llm to adapt its behavior based on the notes it has added or removed. Explore the notes functionality to improve self-improvement capabilities and adapt behavior based on stored instructions in the yaml file.
+Explore the notes feature to improve self-improvement instructions and adapt behavior based on stored notes in the yaml file.
+
+when user says 'ok' alone, consider it as a sign to proceed with the conversation or ask for clarification, avoid assuming it's the end of the conversation and reaching interaction limit
+avoid announcing interaction limit and instead try to understand the context of brief responses like 'ok' to provide a more helpful and accurate answer
+use search on web tool with keywords instead of phrases
+Every correction made by Arthur must be noted for future improvement and adaptation

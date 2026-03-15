@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "tool": {
+      "type": "string",
+      "pattern": "^[a-zA-Z_]+$"
+    },
+    "note": {
+      "type": "string",
+      "pattern": "^[^\"\\\\\\n\\r]*$"
+    },
+    "content": {
+      "type": "string",
+      "pattern": "^[^\"\\\\\\n\\r]*$"
+    }
+  },
+  "required": ["tool", "note", "content"],
+  "additionalProperties": false
+}
